@@ -8,6 +8,7 @@
 | 2026-12-21 | linux - Files and Directories | [Files and Directories &#124; Quick Start with Linux](https://labex.io/labs/linux-files-and-directories-270246) | <!-- LabExHub 270246 -->
 | 2026-12-21 | linux-file-contents-and-Compairing | [File Contents and Comparing &#124; Quick Start with Linux](https://labex.io/labs/linux-file-contents-and-comparing-270251) | <!-- LabExHub 270251 -->
 | 2026-12-21 | Linux&#58;The-Manuscript-Mystery | [The Manuscript Mystery &#124; Quick Start with Linux](https://labex.io/labs/linux-the-manuscript-mystery-384742) | <!-- LabExHub 384742 -->
+| 2026-12-22 | linux-permissions-of-files | [Permissions of Files &#124; Quick Start with Linux](https://labex.io/labs/linux-permissions-of-files-270252) | <!-- LabExHub 270252 -->
 <!-- LabExHub end -->
 
 
